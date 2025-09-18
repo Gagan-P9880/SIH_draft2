@@ -1,0 +1,15 @@
+Django==5.2.6
+djangorestframework==3.16.1
+PyMySQL==1.1.0
+django-cors-headers==4.8.0
+channels==4.0.0
+channels-redis==4.0.0
+redis==4.5.1
+celery==5.2.7
+daphne==4.2.1
+pytest==8.3.4
+pytest-asyncio==0.25.1
+websockets==13.1
+mysqlclient==2.2.0
+djangorestframework-simplejwt==5.3.0
+ortools==9.8.3296
